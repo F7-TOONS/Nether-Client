@@ -22,13 +22,7 @@
       background: radial-gradient(circle at center, #4a0d0d 0%, #120505 70%);
     }
     .logo { width: 180px; height: 180px; object-fit: contain; margin-bottom: 25px; }
-    h1 {
-      font-size: 60px;
-      color: #aa0000;
-      text-shadow: 0 0 25px rgba(255, 40, 40, 0.6);
-      letter-spacing: 2px;
-    }
-    h1 span { color: #ff5555; }
+    .title-img { width: min(600px, 90vw); height: auto; }
     .subtitle { margin: 15px 0 40px; font-size: 18px; color: #d9b8b8; }
     .buttons { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }
     .btn {
@@ -63,7 +57,7 @@
 
   <header>
     <img class="logo" src="logo.png" alt="Nether Client Logo">
-    <h1>NETHER <span>CLIENT</span></h1>
+    <img class="title-img" src="title.png" alt="Nether Client">
     <p class="subtitle">A client pack for Minecraft Bedrock Edition</p>
     <div class="buttons">
       <a class="btn download" href="https://curseforge.com/minecraft-bedrock/texture-packs/nether-client">Download</a>
@@ -73,7 +67,6 @@
 
   <footer>
     <p>Made by <b>F7 TOONS</b></p>
-    <p>This pack is not affiliated with Last Heart SMP or Donut SMP.</p>
   </footer>
 
 </body>
