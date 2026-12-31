@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nether Client - Extensions</title>
   <link rel="icon" type="image/png" href="logo.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#120505">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -71,7 +73,7 @@
     <a class="card" href="death-sounds.html">
       <div>
         <h3>Death Sounds Extension</h3>
-        <p>Custom sounds when a player dies.</p>
+        <p>Custom sounds when you die.</p>
       </div>
       <span class="get">Get</span>
     </a>
@@ -79,7 +81,7 @@
     <a class="card" href="music-player.html">
       <div>
         <h3>Music Player Extension</h3>
-        <p>Custom music player in game.</p>
+        <p>Custom music in game.</p>
       </div>
       <span class="get">Get</span>
     </a>
@@ -95,7 +97,7 @@
     <a class="card" href="custom-totems.html">
       <div>
         <h3>Custom Totems</h3>
-        <p>Custom 3D totem textures.</p>
+        <p>Custom totem textures.</p>
       </div>
       <span class="get">Get</span>
     </a>
@@ -103,5 +105,10 @@
 
   <a class="back" href="index.html">Back</a>
 
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
 </body>
 </html>
