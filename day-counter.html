@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Day Counter Extension - Nether Client</title>
   <link rel="icon" type="image/png" href="logo.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#120505">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -42,12 +44,17 @@
 <body>
 
   <h1>DAY COUNTER EXTENSION</h1>
-  <p class="subtitle">Adds an advancement screen for 100, 250, 1000, 2000, 5000 and 10000 days.</p>
+  <p class="subtitle">Shows the current day on your HUD.</p>
 
   <div class="buttons">
     <a class="btn download" href="#">Download</a>
     <a class="btn back" href="extensions.html">Back</a>
   </div>
 
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
 </body>
 </html>
